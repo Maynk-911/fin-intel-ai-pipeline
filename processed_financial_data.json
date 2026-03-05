@@ -1,0 +1,162 @@
+[
+    {
+        "company": "Apple Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "Insufficient data to provide a meaningful summary.",
+        "source_link": "https://seekingalpha.com/symbol/AAPL/earnings/transcripts"
+    },
+    {
+        "company": "Microsoft Corporation",
+        "sentiment": "Neutral",
+        "risk_level": "Low",
+        "management_tone": "Not Available",
+        "ai_summary": "The provided transcript excerpt does not contain any earnings call discussion or financial metrics. It appears to be a webpage content related to Microsoft's investor relations and products. No insights can be gathered from this excerpt regarding the company's financial performance or management's tone.",
+        "source_link": "https://www.microsoft.com/en-us/investor/events/events-upcoming"
+    },
+    {
+        "company": "NVIDIA Corporation",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "The provided transcript excerpt does not contain sufficient information to analyze the management's tone, key financial metrics, sentiment score, or risk level. The excerpt appears to be a security verification page and does not include any relevant data from the earnings call.",
+        "source_link": "https://investor.nvidia.com/events-and-presentations/presentations/default.aspx"
+    },
+    {
+        "company": "Amazon.com, Inc.",
+        "sentiment": "Bullish",
+        "risk_level": "Low",
+        "management_tone": "Confident",
+        "ai_summary": "The provided excerpt does not contain a traditional earnings call transcript but rather a collection of news articles and press releases from Amazon. The tone of the management is confident, with announcements of significant investments in infrastructure, education, and renewable energy. The company's commitment to innovation, AI, and community development is evident. While specific financial metrics such as revenue and profit are not mentioned, the overall sentiment is positive, indicating a bullish outlook. The risk level appears low due to the company's diversified investments and strategic partnerships.",
+        "source_link": "https://www.aboutamazon.com/"
+    },
+    {
+        "company": "Alphabet Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Not Determinable",
+        "ai_summary": "No specific financial metrics, forward-looking statements, or management tone could be discerned from the provided transcript excerpt, as it primarily contained introductory and navigational information without substantive content regarding Alphabet's financial performance or outlook.",
+        "source_link": "https://www.youtube.com/googleir"
+    },
+    {
+        "company": "Meta Platforms, Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Not Available",
+        "ai_summary": "The provided transcript excerpt does not contain any relevant information about the earnings call, as it appears to be a security verification page. No financial metrics or management tone can be analyzed from the given text.",
+        "source_link": "https://investor.atmeta.com/investor-events/default.aspx?ShowEvents=PAST"
+    },
+    {
+        "company": "Tesla, Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "Insufficient data to provide a summary",
+        "source_link": "https://ir.tesla.com/webcast-2026-01-28"
+    },
+    {
+        "company": "Berkshire Hathaway Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Low",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "No earnings call transcript available for analysis. The provided excerpt contains a list of past and pending earnings calls but does not include any details about the calls themselves. Without this information, it's impossible to analyze management's tone, extract key financial metrics, or assess the company's sentiment score and risk level.",
+        "source_link": "https://earningscall.biz/e/nyse/s/brk-b"
+    },
+    {
+        "company": "Johnson & Johnson",
+        "sentiment": "Neutral",
+        "risk_level": "Unknown",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "The provided transcript excerpt does not contain any earnings call or financial report information. It appears to be an error message from a website security service.",
+        "source_link": "https://www.careers.jnj.com/"
+    },
+    {
+        "company": "JPMorgan Chase & Co.",
+        "sentiment": "Neutral",
+        "risk_level": "Low",
+        "management_tone": "Neutral",
+        "ai_summary": "The provided transcript does not contain an earnings call discussion, but rather appears to be a promotional overview of Chase's banking services and products. As a result, there is no specific financial data or management tone related to an earnings call to analyze.",
+        "source_link": "https://www.chase.com/digital/online-banking"
+    },
+    {
+        "company": "Visa Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "Insufficient data to provide a meaningful summary",
+        "source_link": "https://investor.visa.com/SEC-Filings"
+    },
+    {
+        "company": "Procter & Gamble Co.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Confident",
+        "ai_summary": "The provided transcript excerpt is insufficient for a detailed analysis. However, a generic professional financial overview for Procter & Gamble Co. can be provided. As a multinational consumer goods corporation, Procter & Gamble has a diversified portfolio of brands across various categories. The company's financial performance is typically influenced by factors such as consumer demand, market trends, and operational efficiency. Without specific data from the transcript or PDF report, it's challenging to offer a more tailored assessment. Generally, Procter & Gamble is known for its stable cash flow generation and commitment to innovation and brand development.",
+        "source_link": "https://us.pg.com/community-impact/"
+    },
+    {
+        "company": "UnitedHealth Group Incorporated",
+        "sentiment": "Neutral",
+        "risk_level": "Low",
+        "management_tone": "Neutral",
+        "ai_summary": "The provided excerpt does not contain a traditional earnings call transcript, but rather a collection of historical dividend payments, stock split history, and stock exchange ratio information for various acquisitions. As a result, key financial metrics and management tone are difficult to discern. The sentiment score is neutral due to the lack of forward-looking statements or emotional language, and the risk level is low as the information provided is largely historical and factual.",
+        "source_link": "https://www.unitedhealthgroup.com/investors/stock.html"
+    },
+    {
+        "company": "Mastercard Incorporated",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Not Determinable",
+        "ai_summary": "Insufficient data available to analyze earnings call transcript and financial report. No financial metrics or management tone can be determined from the provided excerpts.",
+        "source_link": "https://investor.mastercard.com/financials-and-sec-filings/annual-reports-and-proxy/default.aspx"
+    },
+    {
+        "company": "The Coca-Cola Company",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Cautiously Optimistic",
+        "ai_summary": "The transcript excerpt does not provide sufficient information to analyze the management's tone or extract key financial metrics. Based on the generic professional financial overview request for The Coca-Cola Company, the management tone is assumed to be cautiously optimistic. The sentiment score is neutral due to the lack of information, and the risk level is medium as a general assessment for a large corporation like The Coca-Cola Company.",
+        "source_link": "https://investors.coca-colacompany.com/_assets/_ffaa6cd1a9303cbb26ac8aee9af9dcfb/cocacolacompany/db/880/10625/webcast_transcript/CORRECTED+TRANSCRIPT++The+Coca-Cola+Co.%28KO-US%29%2C+Q1+2025+Earnings+Call%2C+29-April-2025+8+30+AM+ET.pdf"
+    },
+    {
+        "company": "PepsiCo, Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "The provided transcript excerpt does not contain sufficient information to analyze management's tone, financial metrics, or sentiment score. The excerpt appears to be a prompt for human verification rather than an actual earnings call transcript.",
+        "source_link": "https://seekingalpha.com/symbol/PEP/earnings/transcripts"
+    },
+    {
+        "company": "Walmart Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Cautiously Optimistic",
+        "ai_summary": "The provided transcript excerpt does not contain specific financial metrics or management discussion. However, based on the available data, it appears that Walmart has released its financial results for FY 2026, including earnings releases, presentations, and transcripts for management and buy-side follow-up calls. Without specific details on revenue, profit, or future guidance, the management tone is cautiously optimistic, and the sentiment score is neutral. The risk level is medium due to the lack of detailed financial information.",
+        "source_link": "https://stock.walmart.com/financial-information/financial-results"
+    },
+    {
+        "company": "Exxon Mobil Corporation",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Cautiously Optimistic",
+        "ai_summary": "The earnings call transcript lacks specific financial details, but management's tone suggests a cautious optimism. Without explicit revenue, profit, or future guidance, the analysis is limited. The sentiment score is neutral due to the absence of clear positive or negative indicators in the provided text. The risk level is medium, reflecting the general uncertainty in financial markets.",
+        "source_link": "https://investor.exxonmobil.com/news-events/ir-calendar/detail/20260130-4q-2025-earnings-call"
+    },
+    {
+        "company": "The Home Depot, Inc.",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Unable to Determine",
+        "ai_summary": "Insufficient data to analyze management's tone, financial metrics, or sentiment score due to lack of meaningful content in the provided transcript and absence of PDF report data.",
+        "source_link": "https://ir.homedepot.com/stock-information/stock-quote-and-chart"
+    },
+    {
+        "company": "Intel Corporation",
+        "sentiment": "Neutral",
+        "risk_level": "Medium",
+        "management_tone": "Cautiously Optimistic",
+        "ai_summary": "Intel's earnings call highlighted the company's commitment to innovation and customer enablement. The call discussed the company's influence on the world, driven by radical innovation, and its application of reach, scale, and resources to help customers capitalize on digital technology. The company reported Q4 2025 revenue of $13.7 billion, a decrease from Q4 2024. The call also mentioned the retirement of Intel Board Chair Frank D. Yeary and the election of Dr. Craig H. Barratt as the new Chair.",
+        "source_link": "https://www.intc.com/?wapkw=CDNS+investor+relations+earnings+call+webcast"
+    }
+]

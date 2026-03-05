@@ -1,0 +1,15 @@
+playwright
+python-dotenv
+pandas
+openai-whisper==20240930
+paddlepaddle==2.6.2
+paddleocr==2.9.1
+groq==0.13.0
+PyMuPDF==1.25.1
+Pillow==11.0.0
+requests==2.32.3
+pymongo
+streamlit
+openpyxl
+plotly
+
